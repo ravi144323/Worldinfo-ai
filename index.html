@@ -1,1 +1,73 @@
-HTML
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WorldInfo AI</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+h1 { color: #42d9ff; margin-top: 45px; }
+p { color: #cbd5e1; }
+.box {
+  max-width: 500px;
+  margin: 35px auto;
+  padding: 20px;
+  background: #1e293b;
+  border-radius: 15px;
+}
+input {
+  width: 90%;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  margin: 12px 0;
+}
+button {
+  padding: 13px 25px;
+  background: #08a5d5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+#answer { margin-top: 20px; }
+</style>
+</head>
+<body>
+<h1>🌍 WorldInfo AI</h1>
+<p>Your World, Your Knowledge</p>
+<p>दुनिया की जानकारी अब आपकी भाषा में</p>
+
+<div class="box">
+<h2>Ask Anything</h2>
+<input id="question" placeholder="अपना सवाल लिखें...">
+<br>
+<button onclick="ask()">Ask AI</button>
+<div id="answer"></div>
+</div>
+
+<p>Hindi 🇮🇳 | English 🌐</p>
+<p>WorldInfo AI © 2026</p>
+
+<script>
+function ask() {
+  let q = document.getElementById("question").value;
+  if (!q.trim()) {
+    document.getElementById("answer").innerText =
+      "कृपया अपना सवाल लिखें।";
+    return;
+  }
+  document.getElementById("answer").innerText =
+    "आपका सवाल प्राप्त हुआ: " + q +
+    "। AI सेवा जल्द जोड़ी जाएगी।";
+}
+</script>
+</body>
+</html>
